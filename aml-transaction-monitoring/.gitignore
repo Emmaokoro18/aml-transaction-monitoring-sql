@@ -1,0 +1,12 @@
+# SSMS / SQL Server
+*.bak
+*.mdf
+*.ldf
+*.ndf
+.vs/
+*.suo
+*.user
+
+# OS
+.DS_Store
+Thumbs.db
