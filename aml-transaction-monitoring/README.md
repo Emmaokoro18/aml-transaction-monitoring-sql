@@ -50,24 +50,6 @@ aml-transaction-monitoring/
 2. Run Sections 1–2 first to build the schema and load seed data.
 3. Run Sections 3–9 in order, or independently — each is self-contained and commented.
 
-```sql
--- Example: run just the structuring detection logic
--- (Section 3 in the file)
-```
-
-## Sample output
-
-The risk scoring engine (Section 6) and SAR candidate query (Section 9) produce output like:
-
-| AlertCode | Customer | RiskScore | RiskTier | SARRecommendation |
-|---|---|---|---|---|
-| AML-2024-0091 | Meridian Trade LLC | 94 | Critical | RECOMMEND SAR – High Score |
-| AML-2024-0087 | Darius Okafor | 78 | High | RECOMMEND SAR – Jurisdiction + Volume |
-| AML-2024-0079 | Helena Vasquez | 41 | Medium | Continue Investigation |
-
-## Companion dashboard
-
-This SQL layer powers a React-based investigator dashboard (case queue, risk gauge, transaction drill-down, AI-assisted SAR narrative drafting) — available as a separate artifact / repo.
 
 ## Disclaimer
 
@@ -75,4 +57,4 @@ All customer names, account numbers, and transaction data in this project are sy
 
 ## Author
 
-Built by Emmanuel — Financial Crimes Investigator transitioning into AML Analytics / Fraud Analyst roles, applying domain expertise in SAR filing, BSA compliance, and transaction pattern analysis to SQL-based detection engineering.
+Built by Emmanuel Okoro — Financial Crimes Investigato Analyst
