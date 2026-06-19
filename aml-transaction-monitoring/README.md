@@ -57,4 +57,4 @@ All customer names, account numbers, and transaction data in this project are sy
 
 ## Author
 
-Built by Emmanuel Okoro — Financial Crimes Investigato Analyst
+Built by Emmanuel Okoro — Financial Crimes Analyst
